@@ -2,7 +2,7 @@
 
 2017年ごろの機械翻訳の、不安定で珍妙な訳を再現する翻訳機です。
 
-https://mitubasina.github.io/munou-honyaku/
+https://mitubasina.github.io/honyakuki2017/
 
 - 日本語と英語を相互に翻訳します。
 - 翻訳はブラウザの中の小さな翻訳モデル（[Transformers.js](https://github.com/huggingface/transformers.js)）で行い、入力した文章はどこにも送信されません。
